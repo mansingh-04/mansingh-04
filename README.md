@@ -21,9 +21,30 @@ I'm a CS + AI undergrad — but I spend most of my time as **Co-Founder & CTO of
 
 🤖 **I build agentic AI that does real work.** [ToxiLab](https://github.com/mansingh-04/ToxiLab) — molecular-toxicity ML (108 classifiers + a PyTorch GCN, **0.756 ROC-AUC**) in an interactive 3D web lab · plus an LLM agent that **cut purchase-order processing by 70%**.
 
-### I work with
+### 🛠️ Tech Stack
 
-`Python` · `TypeScript` · `PyTorch` · `Node.js / Express` · `PostgreSQL` · `Claude API & LangChain` — and whatever the problem needs.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+### 🐍 My contribution graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mansingh-04/mansingh-04/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mansingh-04/mansingh-04/output/github-snake.svg" />
+  <img alt="Manpreet's GitHub contribution snake animation" src="https://raw.githubusercontent.com/mansingh-04/mansingh-04/output/github-snake.svg" width="100%" />
+</picture>
 
 ---
 
