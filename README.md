@@ -1,7 +1,5 @@
-<h3 align="center">Manpreet Singh</h3>
-
 <p align="center">
-  <b>I build AI agents and the backends they run on — and unlike most students, I ship them to paying customers.</b>
+  <img src="./assets/banner.png" alt="Manpreet Singh — Co-Founder & CTO @ Zuplin · AI/ML & Agentic AI Engineer" width="100%"/>
 </p>
 
 <p align="center">
@@ -13,7 +11,7 @@
 
 ---
 
-I'm a CS + AI undergrad — but I spend most of my time as **Co-Founder & CTO of Zuplin**, a B2B SaaS platform running in production for real restaurant businesses. When I'm not shipping product, I compete in national-level AI challenges.
+I'm a CS + AI undergrad — but I spend most of my time as **Co-Founder & CTO of [Zuplin](https://zuplin.in)**, a B2B SaaS platform running in production for real restaurant businesses. When I'm not shipping product, I compete in national-level AI challenges.
 
 ### What makes my work different
 
