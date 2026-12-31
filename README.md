@@ -1,7 +1,7 @@
-<h1 align="center">Hi, I'm Manpreet Singh 👋</h1>
+<h3 align="center">Manpreet Singh</h3>
 
 <p align="center">
-  <b>Co-Founder &amp; CTO @ Zuplin</b> · B.Tech in CS + AI · Building with Agentic AI, ML &amp; Backend Systems
+  <b>I build AI agents and the backends they run on — and unlike most students, I ship them to paying customers.</b>
 </p>
 
 <p align="center">
@@ -13,55 +13,20 @@
 
 ---
 
-I'm a Computer Science & AI undergrad who **ships real products**. I co-founded and lead engineering at a B2B SaaS startup, build applied ML systems, and compete in national-level AI challenges.
+I'm a CS + AI undergrad — but I spend most of my time as **Co-Founder & CTO of Zuplin**, a B2B SaaS platform running in production for real restaurant businesses. When I'm not shipping product, I compete in national-level AI challenges.
 
-- 🔭 **Currently:** Scaling Zuplin's multi-tenant SaaS platform &amp; going deep on **Agentic AI / LLM systems**
-- 🌱 **Focus:** Machine Learning · Agentic AI · Backend &amp; System Design
-- 💻 **200+ LeetCode** problems solved
-- 📫 **Reach me:** manpreet.singh2024@nst.rishihood.edu.in
+### What makes my work different
 
----
+🏢 **I ship production software, not demos.** At Zuplin I built a multi-tenant SaaS with Razorpay billing, Petpooja POS integration, and WhatsApp automation — clients saw **45% higher campaign engagement** and **30% more repeat customers**.
 
-## 🏆 Highlights
+🥇 **I compete where it's hard.** Meta PyTorch OpenEnv Hackathon **Grand Finalist** (built an RL environment for LLM KV-cache optimization) · **WorldQuant BRAIN Gold** · Amazon ML Challenge 2026.
 
-- 🥇 **Meta PyTorch OpenEnv Hackathon × Scaler (2026)** — In-person **Grand Finalist** for *Neural PagedAttention*, an RL environment for LLM KV-cache optimization
-- 🥇 **WorldQuant BRAIN** — Gold, Silver &amp; Bronze across all levels; earned Consultant-portal access
-- 🧠 **Amazon ML Challenge 2026** — Built a business entity-resolution pipeline in a timed 72-hour competition
+🤖 **I build agentic AI that does real work.** [ToxiLab](https://github.com/mansingh-04/ToxiLab) — molecular-toxicity ML (108 classifiers + a PyTorch GCN, **0.756 ROC-AUC**) in an interactive 3D web lab · plus an LLM agent that **cut purchase-order processing by 70%**.
 
----
+### I work with
 
-## 🚀 Featured Projects
-
-### 🧪 ToxiLab — AI Molecular Toxicity Platform
-Predicts molecular activity *in silico* before costly lab testing. Trained **108 ML classifiers** plus a **PyTorch GCN** across 12 Tox21 assays — **0.756 ROC-AUC**, deployed in an interactive 3D web lab.
-`PyTorch` · `GNN` · `RDKit` · `XGBoost`
-
-### 🤖 PO Automation Agent — LLM Document Agent
-An **LLM-powered agent** (Claude API) that parses unstructured purchase orders into structured Excel records — **70% faster** than manual entry.
-`TypeScript` · `Node.js` · `Claude API` · `Agentic AI`
+`Python` · `TypeScript` · `PyTorch` · `Node.js / Express` · `PostgreSQL` · `Claude API & LangChain` — and whatever the problem needs.
 
 ---
 
-## 🛠️ Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mansingh-04&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mansingh-04&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="top langs"/>
-</p>
+<p align="center"><i>Building something interesting, or hiring for AI/ML?</i> &nbsp; 📫 <a href="mailto:manpreet.singh2024@nst.rishihood.edu.in">manpreet.singh2024@nst.rishihood.edu.in</a></p>
